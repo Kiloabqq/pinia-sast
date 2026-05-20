@@ -186,3 +186,10 @@ jobs:
 ```
 
 This workflow will run automatically in GitHub, scan all store files in the commit, and upload the gorgeous interactive security report artifact for you to view in your pipeline!
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** - see the [LICENSE](file:///c:/Users/Neo/Downloads/pinia/LICENSE) file for details.
+
